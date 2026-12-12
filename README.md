@@ -1,4 +1,4 @@
-
+Tantei Box Review 2027: Hype or Real Value? Mystery Word Search Software Explained
 Quick verdict
 
 Tantei Box is browser-based software that builds mystery word search books for Amazon KDP, Etsy and Gumroad. It looks like a sensible tool if you want to publish puzzle books without building every grid, clue and answer key by hand. It is not a shortcut to guaranteed income, and reviewers report that all sales are final, so read the refund terms before you pay.
