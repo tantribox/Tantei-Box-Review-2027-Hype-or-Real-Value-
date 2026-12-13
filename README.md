@@ -1,4 +1,5 @@
-#Tantei Box Review 2027: Hype or Real Value?#
+Tantei Box Review 2027: Hype or Real Value?
+
 Mystery Word Search Software Explained
 Quick verdict
 
@@ -6,13 +7,13 @@ Tantei Box is browser-based software that builds mystery word search books for A
 
 👉See current pricing, bonuses and details>> https://www.tanteibox-bonus.com
 
-##What is Tantei Box?##
+What is Tantei Box?
 
 Tantei Box is made by Ike Paz and team (Royalty Prints), with launch scheduled for December 15, 2026. It creates elimination-style word searches. The word list contains one extra name that is not hidden in the grid. Solvers find every other name, and the one left over is the answer to the case.
 
 That hook is what makes it different from a plain word search book. Instead of finding words and finishing the page, the reader solves a small mystery on every page, and a whole book works like a casebook.
 
-##Who it is for##
+Who it is for
 
 Tantei Box is aimed at independent publishers and side-income sellers who want to make puzzle books for:
 
@@ -33,7 +34,7 @@ Exports: print-ready PDF, SVG, PowerPoint and 300 DPI PNG at KDP trim sizes
 Limits: 100 PDFs per month and unlimited 300 DPI PNG
 It runs in the browser on Mac and PC, so there is nothing to install.
 
-##How it works##
+How it works
 
 Pick a format and a theme for your book.
 Choose your names from a built-in list or import your own.
@@ -76,7 +77,7 @@ Case Story & Blurb Writer: case briefing, back-cover blurb, titles and witness s
 Listing & Promo Studio: Amazon search phrases for your keyword boxes, listing copy and promo images
 They run in your browser with no API keys or monthly fees.
 
-##Is Tantei Box worth it?##
+Is Tantei Box worth it?
 
 It can be, if the idea of publishing mystery word search books appeals to you and you accept three things: you have to do the publishing work, results are not guaranteed, and refunds may not be available. The front end at $19 is a low-cost way to test the niche. The optional upgrades are worth considering only after you know what you need.
 
@@ -84,7 +85,7 @@ Good fit: beginners who want to test a puzzle niche, KDP publishers looking for 
 
 Poor fit: anyone expecting guaranteed income, or anyone who does not want to deal with covers, listings and uploads.
 
-##FAQ##
+FAQ
 
 Do I need the upgrades? No. The front end is enough to start.
 
@@ -96,7 +97,7 @@ Is there a monthly fee? The options are listed as one-time prices. The 100 PDFs 
 
 Will this guarantee sales? No. Results vary.
 
-##Final thoughts##
+Final thoughts
 
 Tantei Box takes a slow, repetitive job, building mystery word search puzzles, and turns it into a few clicks. That is its real value. Whether it pays off depends on the books you make and how well you present them. Start small, check the terms, and let your first book tell you what to do next.
 
